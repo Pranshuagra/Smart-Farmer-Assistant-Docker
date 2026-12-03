@@ -1,18 +1,19 @@
 
 ---
-title: Farmer Assistant
+title: Smart Farmer Assistant
 emoji: 🌱
 colorFrom: green
 colorTo: yellow
-sdk: docker
-app_port: 7860
+sdk: gradio
+python_version: "3.11"
+app_file: app.py
 ---
 
-# Farmer Assistant
+# Smart Farmer Assistant
 
-AI Based Farmer Assistant Web Application.
+AI-powered Farmer Assistant Web Application.
 
-Features:
+## Features
 - Crop Recommendation
 - Plant Disease Detection
 - Weather Information
