@@ -11,6 +11,18 @@
 ![License](https://img.shields.io/badge/license-MIT-success)
 
 ---
+## 🌐 Live Project
+
+**Smart Farmer Assistant is live!**
+
+Explore the deployed application here:
+
+🚀 **[Visit Smart Farmer Assistant](https://smart-farmer-assistant-97qk.onrender.com/)**
+https://smart-farmer-assistant-97qk.onrender.com/
+
+Experience AI-powered agricultural assistance through crop recommendation, plant disease detection, weather information, and market price updates.
+
+> **Note:** The application is hosted on Render's free tier. If the service is inactive, the first request may take a little time to load.
 
 # 📌 Project Overview
 
