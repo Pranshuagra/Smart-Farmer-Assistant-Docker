@@ -18,6 +18,7 @@
 Explore the deployed application here:
 
 🚀 **[Visit Smart Farmer Assistant](https://smart-farmer-assistant-97qk.onrender.com/)**
+
 https://smart-farmer-assistant-97qk.onrender.com/
 
 Experience AI-powered agricultural assistance through crop recommendation, plant disease detection, weather information, and market price updates.
